@@ -152,7 +152,7 @@ class DatabaseSeeder extends Seeder
                 'deskripsi' => 'Burger daging sapi homemade, kentang goreng keju, dan aneka milkshake.',
                 'menu' => [
                     ['Double Beef Cheese Burger', 'Makanan Berat', 22000, 'Dua lapis daging sapi murni panggang, keju lumer, saus mayo.', $u('1568901346375-23c9450c58cd'), true],
-                    ['French Fries Curly', 'Camilan', 12000, '​Deskripsi Baru: Kentang goreng berbentuk keriting unik dengan bumbu keju pilihan yang gurih, bertekstur super renyah di setiap gigitan.', $u('1576107232684-1279f3908594'), true],
+                    ['French Fries Curly', 'Camilan', 12000, 'Kentang goreng bumbu keju gurih renyah.', $u('1576107232684-1279f3908594'), true],
                     ['Milkshake Chocolate Float', 'Minuman', 10000, 'Susu kocok cokelat kental dengan es krim vanila.', $u('1572490122747-3968b75cc699'), true],
                 ],
             ],
